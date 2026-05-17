@@ -1,0 +1,5 @@
+data/malicious_phish.csv
+data/url_dataset.csv
+models/phishing_detector.pkl
+__pycache__/
+.streamlit/
